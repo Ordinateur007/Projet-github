@@ -26,7 +26,7 @@ int main()
         cpt2++;
     }
     moy=(float)somme/cpt;
-    printf("la moyenne est:%.1f\n",moy);
+    printf("la moyenne est:%.2f\n",moy);
     printf("%d",cpt2);
 
 
